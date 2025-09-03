@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+ No Hospital       0.78      0.70      0.73      4000
+    Hospital       0.72      0.80      0.76      3909
+
+    accuracy                           0.75      7909
+   macro avg       0.75      0.75      0.75      7909
+weighted avg       0.75      0.75      0.75      7909
