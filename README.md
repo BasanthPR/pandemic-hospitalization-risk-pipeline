@@ -25,13 +25,13 @@ would have looked excellent while the model missed the cases that matter.
 
 ## Approach
 
-- **Streaming risk branch**, XGBoost over 3M+ CDC COVID-19 records, with Bloom-filter
+- **Streaming risk branch**: XGBoost over 3M+ CDC COVID-19 records, with Bloom-filter
   pre-screening to drop duplicate and already-seen records before they reach the model.
-- **Imaging branch**, EfficientNet-B0 for chest X-ray classification, with Grad-CAM so a clinician
+- **Imaging branch**: EfficientNet-B0 for chest X-ray classification, with Grad-CAM so a clinician
   can see which region drove the prediction.
-- **Reasoning layer**, a lightweight GPT-based step that converts model output into auditable
+- **Reasoning layer**: a lightweight GPT-based step that converts model output into auditable
   ALERT / FLAG / LOG triage comments, rather than an unexplained score.
-- **Load validation**, CTGAN generates synthetic records to test streaming robustness beyond the
+- **Load validation**: CTGAN generates synthetic records to test streaming robustness beyond the
   volume the real data could exercise.
 
 ## Repository layout
